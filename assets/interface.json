@@ -1,0 +1,35 @@
+{
+    // 本文件定义通用 UI（MFAAvalonia 等）的行为和显示内容
+    // 文档：https://maafw.xyz/docs/3.3-ProjectInterfaceV2
+    "interface_version": 2,
+    "name": "MaaNodus",
+    "description": "《源初之结》自动化小助手，基于 MaaFramework。非官方项目，与米哈游无关。",
+    "welcome": "MaaNodus 还在开发中：等待《源初之结》首测，目前没有可用任务。",
+    "github": "https://github.com/lastapple/MaaNodus",
+    "version": "0.0.0",
+    "controller": [
+        {
+            "name": "PC 客户端",
+            "type": "Win32",
+            "win32": {
+                // TODO 拿到客户端后，用 python tools/run_task.py --list-windows 查明类名和标题，再收紧这两个正则
+                "class_regex": ".*",
+                "window_regex": ".*",
+                // 截图和输入方式同样要在真实客户端上验证后再定，见 PLAN.md
+                "screencap": "PrintWindow",
+                "mouse": "PostMessageWithCursorPos",
+                "keyboard": "PostMessageWithCursorPos"
+            }
+        }
+    ],
+    "resource": [
+        {
+            "name": "国服",
+            "path": [
+                "./resource"
+            ]
+        }
+    ],
+    // 首条任务拿到内测资格后再加，写法：{ "name": "任务名", "entry": "入口节点名" }
+    "task": []
+}

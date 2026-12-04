@@ -1,0 +1,5 @@
+# 开发环境依赖。版本是 2026-12-05 实际验证通过的版本。
+MaaFw==5.16.1
+jsonschema==4.26.0
+referencing==0.37.0
+-r tools/requirements.txt

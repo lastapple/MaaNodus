@@ -1,0 +1,66 @@
+{
+  "entry": "DevCheck",
+  "success": true,
+  "timed_out": false,
+  "elapsed_s": 1.75,
+  "framework_version": "v5.16.1",
+  "nodes": [
+    {
+      "name": "DevCheck",
+      "completed": true,
+      "recognition": {
+        "hit": true,
+        "algorithm": "DirectHit",
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "action": {
+        "type": "DoNothing",
+        "success": true
+      }
+    },
+    {
+      "name": "DevCheck_Button",
+      "completed": true,
+      "recognition": {
+        "hit": true,
+        "algorithm": "TemplateMatch",
+        "box": [
+          40,
+          40,
+          160,
+          60
+        ],
+        "score": 1.0
+      },
+      "action": {
+        "type": "Click",
+        "success": true
+      }
+    },
+    {
+      "name": "DevCheck_Done",
+      "completed": true,
+      "recognition": {
+        "hit": true,
+        "algorithm": "TemplateMatch",
+        "box": [
+          40,
+          210,
+          200,
+          50
+        ],
+        "score": 1.0
+      },
+      "action": {
+        "type": "DoNothing",
+        "success": true
+      }
+    }
+  ],
+  "out_dir": "debug\\devcheck\\final"
+}

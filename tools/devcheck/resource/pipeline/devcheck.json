@@ -1,0 +1,38 @@
+{
+    // 工具链自检用的最小管线，配合 tools/devcheck.py 的靶子窗口使用。
+    // 靶子窗口 480x320：按钮在 (40,40)，点击后变为按下的样子并在 (40,210) 出现完成标记。
+    "DevCheck": {
+        "next": [
+            "DevCheck_Button"
+        ]
+    },
+    "DevCheck_Button": {
+        "recognition": "TemplateMatch",
+        "template": "devcheck_button.png",
+        "roi": [
+            20,
+            20,
+            200,
+            100
+        ],
+        "threshold": 0.9,
+        "timeout": 8000,
+        "action": "Click",
+        "target": true,
+        "post_delay": 600,
+        "next": [
+            "DevCheck_Done"
+        ]
+    },
+    "DevCheck_Done": {
+        "recognition": "TemplateMatch",
+        "template": "devcheck_done.png",
+        "roi": [
+            20,
+            200,
+            260,
+            80
+        ],
+        "threshold": 0.9
+    }
+}
